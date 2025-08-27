@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Cobrinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Jogo da Cobrinha</h1>
+    <div id="scoreboard">
+        <p id="score">Pontuação: 0</p>
+    </div>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div id="instructions">
+        <p>Use as setas do teclado para mover a cobrinha, ou toque nas setas virtuais abaixo.</p>
+    </div>
+    <div id="touchControls">
+        <button id="left">←</button>
+        <button id="up">↑</button>
+        <button id="right">→</button>
+        <button id="down">↓</button>
+    </div>
+
+    <!-- Botão de reiniciar -->
+    <div id="restartContainer" style="display: none;">
+        <button id="restartButton">Reiniciar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
